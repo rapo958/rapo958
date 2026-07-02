@@ -1,24 +1,27 @@
-# Raport WJM - jak czytac
+# Raport WJM 5 ha+ - jak czytac
+
+To jest poprawiona wersja raportu. W glownej tabeli obowiazuje twardy filtr:
+
+**minimum 50 000 m2 / 5 ha**.
 
 Najwygodniejsza wersja do czytania:
 
-- `raport_inwestycyjny_wjm_mazury_2026_czytelny.html`
+- `raport_wjm_5ha_plus_czytelny.html`
 
 Otworz ten plik w przegladarce. Zawiera:
 
-- krotki przewodnik "jak czytac",
-- shortlist najciekawszych ofert,
-- rankingi,
-- tabele z filtrowaniem i sortowaniem,
-- rozwijane karty wszystkich nieruchomosci,
-- liste ofert wymagajacych telefonu.
+- krotki przewodnik,
+- shortlist ofert do pierwszego telefonu,
+- tabele tylko dla pozycji >= 5 ha,
+- filtrowanie po statusie, jeziorze i ocenie,
+- rozwijane karty ofert,
+- aneks pozycji odrzuconych, ktore nie spelniaja progu 50 000 m2 albo nie sa aktywna oferta WJM.
 
-Wersja pelna / archiwalna:
+Wersja tekstowa:
 
-- `raport_inwestycyjny_wjm_mazury_2026.md`
-- `raport_inwestycyjny_wjm_mazury_2026.html`
+- `raport_wjm_5ha_plus.md`
 
 Dane zrodlowe:
 
-- `../data/oferty_wjm_mazury_2026.csv`
+- `../data/oferty_wjm_5ha_plus_2026.csv`
 
